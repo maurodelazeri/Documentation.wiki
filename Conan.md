@@ -1,0 +1,33 @@
+### Zinnon bintray
+
+https://bintray.com/beta/#/zinnion/cpp?tab=packages
+
+### Clion + conan integration
+
+https://docs.conan.io/en/latest/integrations/clion.html?highlight=server
+
+### Conan build (Clion build)
+
+```
+conan install . -s build_type=Debug --install-folder=cmake-build-debug
+conan install . -s build_type=Release --install-folder=cmake-build-release
+```
+
+### Packages manual search
+
+https://bintray.com/conan/conan-center
+
+
+### Conan docs
+
+https://docs.conan.io/en/latest/reference/commands.html
+
+### Conan CE Edition
+
+docker pull docker.bintray.io/jfrog/artifactory-cpp-ce
+
+### Conan relevant packages
+
+https://jfrog.com/open-source/
+
+way to organize the libraries
