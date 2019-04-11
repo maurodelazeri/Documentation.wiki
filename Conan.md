@@ -1,3 +1,7 @@
+### Relevant tutorial regarding how to use it
+
+https://www.balena.io/blog/deploying-iot-c-projects-with-conan-and-resin/
+
 ### Client setup
 
 ```
