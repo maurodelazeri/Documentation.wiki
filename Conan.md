@@ -47,4 +47,4 @@ https://jfrog.com/open-source/
 
 ### Docker
 
-docker run -it --rm conanio/gcc8 /bin/bash
+`docker run -it --rm conanio/gcc8 /bin/bash`
