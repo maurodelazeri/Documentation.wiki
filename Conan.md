@@ -45,4 +45,6 @@ docker pull docker.bintray.io/jfrog/artifactory-cpp-ce
 
 https://jfrog.com/open-source/
 
-way to organize the libraries
+### Docker
+
+docker run -it --rm conanio/gcc8 /bin/bash
