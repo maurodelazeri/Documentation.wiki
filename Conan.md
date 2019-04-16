@@ -9,7 +9,7 @@ conan remote add bintray https://api.bintray.com/conan/zinnion/cpp
 conan user -p 05a8c60750620986cc2c60da466857458aad052d -r bintray maurodelazeri
 
 conan create . zinnion/stable --build missing
-conan upload "*" -r bintray --all -c
+conan upload "*" -r zinnion --all -c
 
 ```
 
