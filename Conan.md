@@ -6,7 +6,7 @@ https://www.balena.io/blog/deploying-iot-c-projects-with-conan-and-resin/
 
 ```
 conan remote add zinnion https://api.bintray.com/conan/zinnion/cpp
-conan user -p 05a8c60750620986cc2c60da466857458aad052d -r bintray maurodelazeri
+conan user -p 05a8c60750620986cc2c60da466857458aad052d -r zinnion maurodelazeri
 
 conan create . zinnion/stable --build missing
 conan upload "*" -r zinnion --all -c
