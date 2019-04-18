@@ -36,6 +36,12 @@ conan install . -s build_type=Debug --install-folder=cmake-build-debug
 conan install . -s build_type=Release --install-folder=cmake-build-release
 ```
 
+### Tips
+
+macos
+
+`CXXFLAGS='-std=c++11' conan create . zinnion/stable --build missing`
+
 ### Packages manual search
 
 https://bintray.com/conan/conan-center
