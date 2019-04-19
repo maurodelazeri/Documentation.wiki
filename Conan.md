@@ -42,6 +42,8 @@ macos
 
 `CXXFLAGS='-std=c++11' conan create . zinnion/stable --build missing`
 
+https://docs.conan.io/en/latest/reference/conanfile_txt.html
+
 ### Packages manual search
 
 https://bintray.com/conan/conan-center
