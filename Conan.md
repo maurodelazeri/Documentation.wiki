@@ -71,3 +71,34 @@ https://jfrog.com/open-source/
 https://github.com/conan-io/conan-docker-tools
 
 `docker run -it --rm conanio/gcc8 /bin/bash`
+
+
+
+```
+conan-openssl
+conan-zlib
+conan-boost
+conan-bzip2
+conan-lz4
+conan-lzma
+conan-zstd
+conan-snappy
+conan-asio
+conan-libssh2
+conan-libcurl
+conan-date
+conan-gflags
+conan-tbb
+conan-c-ares
+conan-librdkafka
+conan-nng
+conan-rocksdb
+conan-fmt
+conan-spdlog
+conan-rapidjson
+conan-mbedtls
+conan-grpc
+conan-protobuf
+conan-mysql-connector-c
+conan-rocksdb
+```
