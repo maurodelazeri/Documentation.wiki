@@ -5,6 +5,9 @@ https://www.balena.io/blog/deploying-iot-c-projects-with-conan-and-resin/
 ### Client setup
 
 ```
+conan remote add zinnion http://conan.zinnion.com/artifactory/api/conan/conan
+conan user -p AP64WbUs3EasjDBXH2QGp6Gw81Q -r zinnion admin
+
 conan remote add zinnion https://api.bintray.com/conan/zinnion/cpp
 conan user -p 05a8c60750620986cc2c60da466857458aad052d -r zinnion maurodelazeri
 ```
