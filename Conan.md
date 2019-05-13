@@ -6,7 +6,7 @@ https://www.balena.io/blog/deploying-iot-c-projects-with-conan-and-resin/
 
 ```
 conan remote add zinnion http://conan.zinnion.com/artifactory/api/conan/conan
-conan user -p AP64WbUs3EasjDBXH2QGp6Gw81Q -r zinnion admin
+conan user -p AP2bzAoJrfMmbWgYKw3ZmFB8GWT -r zinnion admin
 
 docker run --name artifactory -d -v /opt/jfrog/artifactory:/var/opt/jfrog/artifactory -p 80:8081 docker.bintray.io/jfrog/artifactory-cpp-ce:latest -D
 
