@@ -1,4 +1,4 @@
-sudo apt-get install libtool autoconf pg-conf
+sudo apt-get install libtool autoconf pkg-config
 
 Update Openssl for lib event 
 
