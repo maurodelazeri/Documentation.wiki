@@ -118,6 +118,11 @@ conan-rapidjson
 conan-mbedtls
 conan-grpc
 conan-protobuf
-conan-mysql-connector-c
 conan-rocksdb
+conan-libcurl
+conan-libwebsockets
+conan-date
+conan-cppkafka
+conan-libpqxx
+conan-prometheus-cpp
 ```
