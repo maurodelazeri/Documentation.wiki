@@ -38,4 +38,11 @@ sysctl -w net.core.somaxconn=61440
 echo never > /sys/kernel/mm/transparent_hugepage/enabled
 ```
 
+```
+swapoff -a
+
+comment fstab that refers to swap
+
+Ex: #/swap.img      none    swap    sw      0       0
+```
 
