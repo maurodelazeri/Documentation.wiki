@@ -14,6 +14,25 @@ conan remote add zinnion https://api.bintray.com/conan/zinnion/cpp
 conan user -p 05a8c60750620986cc2c60da466857458aad052d -r zinnion maurodelazeri
 ```
 
+~/.conan/remotes.json
+
+```
+ {
+     "remotes":[
+         {
+             "name":"conan-center",
+             "url":"https://api.bintray.com/conan/conan/conan-center",
+             "verify_ssl":true
+         },
+         {
+             "name":"zinnion",
+             "url":"http://conan.zinnion.com/artifactory/api/conan/conan",
+             "verify_ssl":false
+         }
+     ]
+}
+```
+
 `conan create . zinnion/stable --build missing -s compiler.libcxx=libstdc++11`
 
 **or**
