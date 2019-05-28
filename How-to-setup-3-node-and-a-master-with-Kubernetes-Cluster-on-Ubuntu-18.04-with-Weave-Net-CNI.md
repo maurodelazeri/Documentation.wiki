@@ -77,6 +77,8 @@ kubeadm join 68.169.103.45:6443 --token uysmhj.1mqap6kkch7dlobm \
 
 ```
 
+### Master only
+
 ```
 k8s-admin@k8s-master:~$ kubectl get nodes
 NAME          STATUS    ROLES     AGE       VERSION
