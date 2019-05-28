@@ -22,6 +22,13 @@ $ cat /etc/hosts
 ```
 
 ```
+sudo useradd -s /bin/bash -m k8s-admin
+sudo passwd k8s-admin
+sudo usermod -aG sudo k8s-admin
+echo "k8s-admin ALL=(ALL) NOPASSWD:ALL" | sudo tee /etc/sudoers.d/k8s-admin
+```
+
+```
 sudo swapoff -a
 
 Swap must be disabled from fstab
@@ -78,3 +85,34 @@ k8s-node-01   Ready     <none>    2m        v1.11.0
 k8s-node-02   Ready     <none>    1m        v1.11.0
 ```
 
+Switch to k8s-adminand copy Kubernetes configuration file with cluster information.
+
+```
+su - k8s-admin
+mkdir -p $HOME/.k8s
+sudo cp -i /etc/kubernetes/admin.conf $HOME/.k8s/config
+sudo chown $(id -u):$(id -g) $HOME/.k8s/config
+export KUBECONFIG=$HOME/.k8s/config
+echo "export KUBECONFIG=$HOME/.k8s/config" | tee -a ~/.bashrc
+```
+
+Weave Net
+
+```
+kubectl apply -f "https://cloud.weave.works/k8s/net?k8s-version=$(kubectl version | base64 | tr -d '\n')"
+```
+
+```
+root@k8s-master:~# kubectl get pod -n kube-system | grep weav
+weave-net-64t2c                      2/2     Running             0          31s
+weave-net-94hxf                      1/2     Running             0          31s
+weave-net-p6f49                      2/2     Running             0          31s
+weave-net-pf2l8                      2/2     Running             0          31s
+```
+
+```
+root@k8s-node-01:~# ip ad | grep weave
+7: weave: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1376 qdisc noqueue state UP group default qlen 1000
+    inet 10.44.0.0/12 brd 10.47.255.255 scope global weave
+10: vethwe-bridge@vethwe-datapath: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1376 qdisc noqueue master weave state UP group default 
+```
