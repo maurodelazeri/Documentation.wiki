@@ -159,8 +159,9 @@ kubectl -n kube-system describe secret $(kubectl -n kube-system get secret | gre
 
 ```
 $ kubectl proxy
+```
+
 Now access Dashboard at:
 
-http://localhost:8001/api/v1/namespaces/kube-system/services/https:kubernetes-dashboard:/proxy/.
-
-```
+[`http://localhost:8001/api/v1/namespaces/kube-system/services/https:kubernetes-dashboard:/proxy/`](
+http://localhost:8001/api/v1/namespaces/kube-system/services/https:kubernetes-dashboard:/proxy/).
