@@ -3,6 +3,10 @@
 ### All nodes
 
 ```
+sed -i "s/preserve_hostname: false/preserve_hostname: true/g" /etc/cloud/cloud.cfg
+```
+
+```
 sudo hostnamectl set-hostname k8s-master
 sudo hostnamectl set-hostname k8s-node-01
 sudo hostnamectl set-hostname k8s-node-02
