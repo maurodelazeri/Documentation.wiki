@@ -169,6 +169,8 @@ http://localhost:8001/api/v1/namespaces/kube-system/services/https:kubernetes-da
 
 ### Storage
 
+https://vocon-it.com/2018/12/20/kubernetes-local-persistent-volumes/
+
 ```
 $ cat storageClass.yaml 
 kind: StorageClass
