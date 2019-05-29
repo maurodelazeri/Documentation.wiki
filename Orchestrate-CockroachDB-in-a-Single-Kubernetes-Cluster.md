@@ -1,0 +1,1 @@
+REF: https://www.cockroachlabs.com/docs/stable/orchestrate-cockroachdb-with-kubernetes.html#manual
