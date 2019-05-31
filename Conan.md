@@ -14,6 +14,14 @@ conan remote add zinnion https://api.bintray.com/conan/zinnion/cpp
 conan user -p 05a8c60750620986cc2c60da466857458aad052d -r zinnion maurodelazeri
 ```
 
+### Kubernetes
+
+conan remote add zinnion http://conan.zinnion.com/artifactory/api/conan/conan
+
+conan user -p APAPnA3TsrMDzLJtHQjavm579XJ -r zinnion admin
+
+
+
 ~/.conan/remotes.json
 
 ```
