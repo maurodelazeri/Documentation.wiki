@@ -103,7 +103,6 @@ https://github.com/conan-io/conan-docker-tools
 
 ```
 conan-openssl
-conan-ninja_installer
 conan-zlib
 conan-boost
 conan-bzip2
@@ -129,6 +128,8 @@ conan-grpc
 conan-protobuf
 conan-rocksdb
 conan-libcurl
+conan-ninja_installer
+conan-gyp_installer
 conan-libwebsockets
 conan-date
 conan-cppkafka
