@@ -128,6 +128,7 @@ conan-grpc
 conan-protobuf
 conan-rocksdb
 conan-libcurl
+conan-libevent
 conan-ninja_installer
 conan-gyp_installer
 conan-libwebsockets
