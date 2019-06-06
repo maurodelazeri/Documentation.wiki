@@ -134,6 +134,7 @@ conan-gyp_installer
 conan-libwebsockets
 conan-date
 conan-cppkafka
+conan-libpq
 conan-libpqxx
 conan-prometheus-cpp
 ```
