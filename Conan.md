@@ -14,12 +14,6 @@ conan user -p AP7ajFFV57wvcPQpFSFVpP4XDGB -r <REMOTE> admin
 
 ### Kubernetes
 
-conan remote add zinnion http://conan.zinnion.com/artifactory/api/conan/conan
-
-conan user -p APAPnA3TsrMDzLJtHQjavm579XJ -r zinnion admin
-
-
-
 ~/.conan/remotes.json
 
 ```
