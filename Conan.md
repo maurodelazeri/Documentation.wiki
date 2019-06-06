@@ -103,6 +103,7 @@ https://github.com/conan-io/conan-docker-tools
 
 ```
 conan-openssl
+conan-ninja_installer
 conan-zlib
 conan-boost
 conan-bzip2
