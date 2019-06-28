@@ -12,7 +12,7 @@ Field types
 
 https://lucene.apache.org/solr/guide/8_1/field-types-included-with-solr.html
 
-
+```
 curl -X POST -H 'Content-Type: application/json' 'http://68.169.103.40:8983/solr/coinbasepro.trades.btc-usd/update/json/docs' --data-binary '
 {
 "id": "321295f4-99d9-11e9-a2a3-2a2ae2dbcce4"
@@ -34,3 +34,4 @@ curl -X POST -H 'Content-type:application/json' --data-binary '{"add-copy-field"
 curl -X POST -H 'Content-type:application/json' --data-binary '{"add-field": {"name":"sabendos", "type":"text_general", "multiValued":false, "stored":true}}' http://68.169.103.40:8983/solr/coinbasepro.trades.btc-usd/schema
 
 curl -X POST -H 'Content-type:application/json' --data-binary '{"add-field": {"name":"sabendos3", "type":"text_general", "multiValued":false, "stored":true},"add-field":{ "name":"sabendos2", "type":"text_general", "multiValued":false, "stored":true }}' http://68.169.103.40:8983/solr/coinbasepro.trades.btc-usd/schema
+```
