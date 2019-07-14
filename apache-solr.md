@@ -1,37 +1,53 @@
-Time Series
-
-https://lucene.apache.org/solr/guide/7_5/time-series.html
+https://lucene.apache.org/solr/guide/8_1/configsets-api.html
 
 ```
-solr create_core -c coinbasepro.trades.btc-usd
-
-solr create_core -c trades
+curl http://localhost:8983/solr/admin/configs?action=LIST
 ```
 
-Field types
-
-https://lucene.apache.org/solr/guide/8_1/field-types-included-with-solr.html
+```
+curl -X POST --header "Content-Type:application/octet-stream" --data-binary @_default_orderbooks.zip "http://localhost:8983/solr/admin/configs?action=UPLOAD&name=_zinnionOrderbooks"
+curl -X POST --header "Content-Type:application/octet-stream" --data-binary @_default_trades.zip "http://localhost:8983/solr/admin/configs?action=UPLOAD&name=_zinnionTrades"
+curl -X POST --header "Content-Type:application/octet-stream" --data-binary @_default_currencies.zip "http://localhost:8983/solr/admin/configs?action=UPLOAD&name=_zinnionCurrencies"
+```
 
 ```
-curl -X POST -H 'Content-Type: application/json' 'http://68.169.103.40:8983/solr/coinbasepro.trades.btc-usd/update/json/docs' --data-binary '
-{
-"id": "321295f4-99d9-11e9-a2a3-2a2ae2dbcce4"
-"system_timestamp": "2014-11-06T10:34:47.123456Z",
-"venue_timestamp": "2014-11-06T10:34:47.123456Z",
-"price": 7834.23,
-"volume": 22.32,
-"side": "EXA"
-}'
-
-curl "http://68.169.103.40:8983/solr/coinbasepro.trades.btc-usd/update?commit=true" -H "Content-Type: text/xml" --data-binary "*:*"
-
-
-curl -s "http://68.169.103.40:8983/solr/coinbasepro.trades.btc-usd/select?q=price:7834.23&rows=10&start=0&wt=json"
-
-
-curl -X POST -H 'Content-type:application/json' --data-binary '{"add-copy-field" : {"source":"*","dest":"_text_"}}' http://68.169.103.40:8983/solr/coinbasepro.trades.btc-usd/schema
-
-curl -X POST -H 'Content-type:application/json' --data-binary '{"add-field": {"name":"sabendos", "type":"text_general", "multiValued":false, "stored":true}}' http://68.169.103.40:8983/solr/coinbasepro.trades.btc-usd/schema
-
-curl -X POST -H 'Content-type:application/json' --data-binary '{"add-field": {"name":"sabendos3", "type":"text_general", "multiValued":false, "stored":true},"add-field":{ "name":"sabendos2", "type":"text_general", "multiValued":false, "stored":true }}' http://68.169.103.40:8983/solr/coinbasepro.trades.btc-usd/schema
+curl -v "http://localhost:8983/solr/admin/collections?action=CREATE&name=orderbooks&numShards=3&replicationFactor=1&maxShardsPerNode=1&collection.configName=_zinnionOrderbooks"
+curl -v "http://localhost:8983/solr/admin/collections?action=CREATE&name=trades&numShards=3&replicationFactor=1&maxShardsPerNode=1&collection.configName=_zinnionTrades"
+curl -v "http://localhost:8983/solr/admin/collections?action=CREATE&name=currencies&numShards=3&replicationFactor=1&maxShardsPerNode=1&collection.configName=_zinnionCurrencies"
 ```
+
+```
+curl -X DELETE http://localhost:8983/api/cluster/configs/_zinnionOrderbooks?omitHeader=true
+```
+
+https://lucene.apache.org/solr/guide/8_1/schema-api.html#schema-api
+  
+http://deeplearning.lipingyang.org/2017/05/13/apache-solr-schema-explained/
+
+curl http://localhost:8983/solr/orderbooks/schema/fields
+
+```
+curl -X POST -H 'Content-type:application/json' --data-binary '{
+  "add-field":{
+     "name":"sell_by",
+     "type":"pdate",
+     "stored":true }
+}' http://localhost:8983/solr/orderbooks/schema
+```
+
+### REMOVE ALL DATA FROM A COLLECTION
+
+```
+curl "http://localhost:8983/solr/currencies/update?commit=true" -H "Content-Type: text/xml" --data-binary '<delete><query>*:*</query></delete>'
+```
+
+```
+curl -X POST -H 'Content-type:application/json' --data-binary '{
+  "add-field":{
+     "name":"sell_by",
+     "type":"pdate",
+     "stored":true }
+}' http://localhost:8983/solr/orderbooks/schema
+```
+
+https://www.youtube.com/watch?v=kTNe3TaqFvo
