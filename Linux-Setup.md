@@ -8,6 +8,11 @@ root hard nofile 1000000
 ```
 
 ```
+/etc/systemd/user.conf
+DefaultLimitNOFILE=65535
+```
+
+```
 /etc/pam.d/common-session
 
 session required pam_limits.so
@@ -36,6 +41,10 @@ sysctl -w net.core.somaxconn=61440
 
 ```
 echo never > /sys/kernel/mm/transparent_hugepage/enabled
+```
+
+```
+systemctl daemon-reexec
 ```
 
 ```
