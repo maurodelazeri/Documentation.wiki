@@ -1,3 +1,5 @@
+ulimit -n
+
 ```
 /etc/security/limits.conf
 
