@@ -10,11 +10,23 @@ apt-get install libelf-dev libssl-dev
 wget https://cdn.kernel.org/pub/linux/kernel/v5.x/linux-5.2.8.tar.xz
 tar xf linux-5.2.8.tar.xz
 cd linux-5.2.8
+
+### Attention
 cp /boot/config-4.19.0-0.bpo.5-amd64 .config
 
-make menuconfig
 
-make deb-pkg -j6
+```
+make menuconfig
+make -j`nproc` deb-pkg
+```
+
+### Debian 10
+
+```
+make menuconfig`
+make -j`nproc` bindeb-pkg
+```
+
 dpkg -i ../linux-*.deb
 
 ```
