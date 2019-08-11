@@ -58,3 +58,7 @@ mkdir /opt/linux;cd /opt/linux;apt-get update;apt-get upgrade -y;apt-get -y inst
 
 apt-get install rsync;make -j`nproc` bindeb-pkg
 ```
+
+### Manual
+
+https://www.cyberciti.biz/tips/compiling-linux-kernel-26.html
