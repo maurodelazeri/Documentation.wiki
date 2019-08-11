@@ -12,6 +12,8 @@ tar xf linux-5.2.8.tar.xz
 cd linux-5.2.8
 cp /boot/config-4.19.0-0.bpo.5-amd64 .config
 
+make menuconfig
+
 make deb-pkg -j6
 dpkg -i ../linux-*.deb
 
