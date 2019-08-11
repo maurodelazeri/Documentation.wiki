@@ -26,6 +26,8 @@ make -j`nproc` deb-pkg
 
 ### Debian 10
 
+https://wiki.debian.org/BuildADebianKernelPackage
+
 ```
 make menuconfig`
 make -j`nproc` bindeb-pkg
