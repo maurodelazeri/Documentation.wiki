@@ -1,3 +1,7 @@
+docker run -it --rm node:8 /bin/bash
+
+
+
 ```bash
 # Install Docker CE
 ## Set up the repository:
