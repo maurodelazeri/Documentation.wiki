@@ -1,29 +1,31 @@
+`apt-get install -y build-essential tcl`
+
+`curl -O http://download.redis.io/redis-stable.tar.gz`
+
+`tar xzvf redis-stable.tar.gz`
+
+`cd redis-stable`
+
+`make`
+
+`make test`
+
+`make install`
+
+`mkdir /etc/redis`
+
+`cp redis.conf /etc/redis`
+
+edit `/etc/redis/redis.conf`
+
 ```
-apt-get install -y build-essential tcl
+supervised systemd
 
-curl -O http://download.redis.io/redis-stable.tar.gz
+dir /var/lib/redis
+```
 
-tar xzvf redis-stable.tar.gz
 
-cd redis-stable
-
-make
-
-make test
-
-make install
-
-mkdir /etc/redis
-
-cp redis.conf /etc/redis
-
-edit /etc/redis/redis.conf
-
-supervised `systemd`
-
-dir `/var/lib/redis`
-
-touch /etc/systemd/system/redis.service
+`touch /etc/systemd/system/redis.service`
 
 ```
 [Unit]
@@ -41,20 +43,20 @@ Restart=always
 WantedBy=multi-user.target
 ```
 
-adduser --system --group --no-create-home redis
+`adduser --system --group --no-create-home redis`
 
-mkdir /var/lib/redis
+`mkdir /var/lib/redis`
 
-chown redis:redis /var/lib/redis
+`chown redis:redis /var/lib/redis`
 
-chmod 770 /var/lib/redis
+`chmod 770 /var/lib/redis`
 
-systemctl start redis
+`systemctl start redis`
 
-systemctl status redis
+`systemctl status redis`
 
-redis-cli
+`redis-cli`
 
-ping
+`ping`
 
 ```
