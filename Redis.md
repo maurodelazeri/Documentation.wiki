@@ -1,6 +1,8 @@
-`apt-get install -y build-essential tcl`
+`apt-get install -y build-essential tcl hugepages`
 
 `curl -O http://download.redis.io/redis-stable.tar.gz`
+
+`hugeadm --thp-never`
 
 `tar xzvf redis-stable.tar.gz`
 
