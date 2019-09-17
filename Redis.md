@@ -1,3 +1,4 @@
+```
 apt-get install -y build-essential tcl
 
 curl -O http://download.redis.io/redis-stable.tar.gz
@@ -56,4 +57,4 @@ redis-cli
 
 ping
 
-
+```
