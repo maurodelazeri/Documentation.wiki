@@ -3,3 +3,5 @@ https://www.reddit.com/r/algotrading/comments/dj5hbl/performance_visualizers_for
 https://github.com/ranaroussi/quantstats
 
 http://isomorphisms.sdf.org/maxdama.pdf
+
+https://www.backtrader.com/home/helloalgotrading/
