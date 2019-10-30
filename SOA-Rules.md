@@ -1,9 +1,9 @@
 <h3>Margin Requirements</h3>
 <p>Margin Requirement varies depending on the trading symbols, leverage, trading volume and market situation.</p>
-<p>You can see the real-time margin, free margin and currently used margin in MT4 trading platform though, margin can be calculated using the following formula:</p>
+<p>You can see the real-time margin, free margin and currently used margin in trading platform though, margin can be calculated using the following formula:</p>
 <p><span class="text-underline">Margin Requirement = (current market price x volume) / account leverage</span></p>
 <p>As you can see in the calculation above, higher the leverage, smaller the margin required.</p>
-<p>If you have chosen 1:1000 leverage for youraccount, then you will be required 1000 times less as margin requirement.</p>
+<p>If you have chosen 1:1000 leverage for your account, then you will be required 1000 times less as margin requirement.</p>
 <h3>Example of calculating “Margin Requirement”</h3>
 <p>EUR/USD is quoted at the current market price of 1.35645, your account has a leverage of 1:400 and you would like to trade one standard lot.</p>
 <p>In this case, your margin calculation would be:</p>
