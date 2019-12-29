@@ -6,9 +6,9 @@ https://www.howtoforge.com/tutorial/how-to-install-openssl-from-source-on-linux/
 
 ```
 cd /usr/local/src/
-wget https://www.openssl.org/source/openssl-1.1.1b.tar.gz
-tar -xf openssl-1.1.1b.tar.gz
-cd openssl-1.1.1b
+wget https://www.openssl.org/source/openssl-1.1.1d.tar.gz
+tar -xf openssl-1.1.1d.tar.gz
+cd openssl-1.1.1d
 
 openssl version -a
 
@@ -24,7 +24,7 @@ sudo ldconfig -v
 mv /usr/bin/c_rehash /usr/bin/c_rehash.BEKUP
 mv /usr/bin/openssl /usr/bin/openssl.BEKUP
 
-ln -s /usr/local/ssl/openssl /usr/bin/openssl
+ln -s /usr/local/ssl/bin/openssl /usr/bin/openssl
 
 which openssl
 
