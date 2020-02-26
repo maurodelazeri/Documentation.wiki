@@ -26,6 +26,12 @@ mv /usr/bin/openssl /usr/bin/openssl.BEKUP
 
 ln -s /usr/local/ssl/bin/openssl /usr/bin/openssl
 
+vim /etc/environment
+
+```
+PATH="/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/local/ssl/bin"
+```
+
 which openssl
 
 openssl version -a
