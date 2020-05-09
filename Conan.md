@@ -56,8 +56,8 @@ https://docs.conan.io/en/latest/integrations/clion.html?highlight=server
 ```
 --build missing (if we dont have binaries)
 
-conan install . -s build_type=Debug --install-folder=cmake-build-debug
-conan install . -s build_type=Release --install-folder=cmake-build-release
+conan install . -s build_type=Debug --install-folder=cmake-build-debug --build missing`
+conan install .. -s build_type=Release --install-folder=. --build missing`
 ```
 
 ### Tips
