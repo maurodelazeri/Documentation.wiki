@@ -1,38 +1,91 @@
-### Position
-	Take profit / Stop Loss - Done
-	Close - Done
-	PositionModify - Done
-### Order	
-	Take profit / Stop Loss - Done
-	Order needs to be updated once we Trigger to open a Position - Done
-	Trigger Position - Done
-	Cancel - Done
-	Expiration - Done
+```
+git clone  https://github.com/grpc/grpc.git
+cd grpc
+git checkout tags/v1.28.1
+git submodule update --init
+make -j$(nproc) REQUIRE_CUSTOM_LIBRARIES_opt=1 static
+make install
 
-### Balances
-     Pending Order - Ok
-     Cancel Pending orders - Ok
-     Trigger Pending orders - OK
-     Trigger Position close - OK
+git clone  https://github.com/protocolbuffers/protobuf.git
+cd protobuf
+git checkout tags/v3.11.4
+git submodule update --init --recursive
+./autogen.sh
+mkdir cmake/build
+cd cmake/build
+cmake .. -Dprotobuf_WITH_ZLIB=ON -Dprotobuf_MSVC_STATIC_RUNTIME=ON
+make -j$(nproc)
+make install
 
-Exceptions:
- System is in halt and later starting with the current price way off, this ll liquidate positions and open pending orders causing a cascate of events.
 
-### Web
+download boost
+tar -zxvf boost_1_73_0.tar.gz
+cd boost_1_73_0
+./b2 --target=static
+./b2 install
 
- ```
- Load Algorithms Execution Graph table from the API
- Live view updates in real time like on the Simulation
- Adjust Indicators to get the correct template with number of inputs and type based on the indicator name
- Auth
- Theme update
- pkg update
- dark mode
- Web Buy/Sell/Close/Invert
- ```
 
- ```
- Adjust Live/Simulation modes (need to think more)
- Think how to display the current profit/Loss live
- Let the user Cancel/Close/Amend Positions and Orders
- ```
+git clone https://github.com/warmcat/libwebsockets.git
+cd libwebsockets
+cmake . -DLWS_WITH_SHARED=OFF -DLWS_WITH_SSL=ON
+make -j$(nproc)
+make install
+
+
+git clone https://github.com/mariadb-corporation/mariadb-connector-c.git
+cd mariadb-connector-c
+cmake . 
+make -j$(nproc)
+make install
+cmake . -DCMAKE_BUILD_TYPE=Release
+
+git clone https://github.com/oneapi-src/oneTBB.git
+cd oneTBB
+make
+sudo find . -name libtbb* | while read line;do sudo cp $line /usr/local/lib;done
+sudo cp -r include/tbb /usr/local/include/
+
+git clone https://github.com/cpp-redis/cpp_redis.git
+cd cpp_redis
+git submodule init && git submodule update
+mkdir build && cd build
+cmake .. -DCMAKE_BUILD_TYPE=Release
+make -j$(nproc)
+make install
+
+
+git clone https://github.com/gabime/spdlog.git
+cd spdlog && mkdir build && cd build
+cmake .. 
+make -j$(nproc)
+make install
+
+
+sudo apt-get install libgtest-dev
+git close https://github.com/Thalhammer/jwt-cpp.git
+cd jwt-cpp
+cmake .
+make -j$(nproc)
+make install
+
+git clone https://github.com/gabime/spdlog.git
+cd spdlog && mkdir build && cd build
+cmake .. && make -j
+
+
+git clone https://github.com/zeromq/libzmq.git
+cd libzmq && mkdir build && cd build
+cmake .. && make -j$(nproc) && make install
+
+git clone https://github.com/zeromq/cppzmq.git
+cd cppzmq && mkdir build && cd build
+cmake .. && make -j$(nproc) && make install
+
+git clone https://github.com/Tencent/rapidjson.git
+cd rapidjson && mkdir build && cd build
+cmake .. && make -j$(nproc) && make install
+
+git clone https://github.com/HowardHinnant/date.git
+cd date && mkdir build && cd build
+cmake .. && make -j$(nproc) && make install
+```
