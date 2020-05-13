@@ -10,6 +10,9 @@ or
 
 cmake .. -DgRPC_INSTALL=ON -DCMAKE_BUILD_TYPE=Release -DgRPC_PROTOBUF_PROVIDER=package -DgRPC_SSL_PROVIDER=package -DgRPC_ZLIB_PROVIDER=package
 
+
+CXXFLAGS="$CXXFLAGS -fPIC"
+
 git clone  https://github.com/protocolbuffers/protobuf.git
 cd protobuf
 git checkout tags/v3.11.4
