@@ -95,4 +95,8 @@ cmake .. && make -j$(nproc) && make install
 git clone https://github.com/HowardHinnant/date.git
 cd date && mkdir build && cd build
 cmake .. && make -j$(nproc) && make install
+
+git clone https://gitlab.com/libeigen/eigen.git
+cd eigen && mkdir build && cd build
+cmake .. && make -j$(nproc) && make install
 ```
