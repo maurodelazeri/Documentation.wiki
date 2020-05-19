@@ -101,6 +101,6 @@ cd eigen && mkdir build && cd build
 cmake .. && make -j$(nproc) && make install
 
 git clone https://gitlab.com/libeigen/math.git
-cd math && mkdir build && cd build
-cmake .. && make -j$(nproc) && make install
+cd math; make -j4 -f math/make/standalone math-libs
+cp -r stan /usr/local/include/
 ```
