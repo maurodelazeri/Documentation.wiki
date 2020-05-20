@@ -108,4 +108,6 @@ sudo ln -sf eigen3/Eigen Eigen
 sudo ln -sf eigen3/unsupported unsupported
 
 https://computing.llnl.gov/projects/sundials/sundials-software
+cd eigen && mkdir build && cd build
+cmake .. && make -j$(nproc) && make install
 ```
