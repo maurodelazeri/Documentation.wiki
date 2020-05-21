@@ -2,7 +2,7 @@
 
 In many ways, the Sortino ratio is a better choice, especially when measuring and comparing the performance of managers whose programs exhibit positive skew in their return distributions. The Sortino ratio is a modification of the Sharpe ratio, using downside deviation rather than standard deviation as the measure of risk — i.e., only those returns falling below a user-specified target (&quot;Desired Target Return&quot;) or required rate of return are considered risky (see &quot;Good news, bad news&quot;).
 
-![](RackMultipart20200521-4-14q8fm7_html_49681585830aa3c9.png)
+![](https://github.com/maurodelazeri/Documentation/blob/master/images/sortino/sortino_1.png)
 
 It is interesting to note that even Nobel laureate Harry Markowitz, when he developed Modern Portfolio Theory (MPT) in 1959, recognized that because only downside deviation is relevant to investors, using it to measure risk would be more appropriate than using standard deviation. However, he used variance (the square of standard deviation) in his MPT work because optimizations using downside deviation were computationally impractical at the time.
 
@@ -10,7 +10,7 @@ In the early 1980s, Dr. Frank Sortino had undertaken research to come up with an
 
 The Sortino ratio, S, is defined as:
 
-![](RackMultipart20200521-4-14q8fm7_html_832b53a37bb1461e.png)
+![](https://github.com/maurodelazeri/Documentation/blob/master/images/sortino/sortino_2.png)
 
 where
 
@@ -22,7 +22,7 @@ The target downside deviation is defined as the root-mean-square, or RMS, of the
 
 Target Downside Deviation =
 
-![](RackMultipart20200521-4-14q8fm7_html_3689504f93a4184d.png)
+![](https://github.com/maurodelazeri/Documentation/blob/master/images/sortino/sortino_3.png)
 
 where
 
@@ -36,7 +36,7 @@ The equation for TDD is very similar to the definition of standard deviation:
 
 Standard Deviation =
 
-![](RackMultipart20200521-4-14q8fm7_html_6608addee681c039.png)
+![](https://github.com/maurodelazeri/Documentation/blob/master/images/sortino/sortino_4.png)
 
 where
 
