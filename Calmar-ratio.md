@@ -1,0 +1,1 @@
+To arrive at a fund's Calmar ratio, we take its average annual rate of return over the past three years and divide it by the fund's maximum drawdown over that same time period. So if a fund's average annual rate of return is 50% (day trading we use **AHPR**) and its maximum drawdown is 25%, its Calmar ratio is 2.
