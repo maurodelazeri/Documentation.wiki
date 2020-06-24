@@ -1,3 +1,6 @@
+https://kifarunix.com/install-and-deploy-kubernetes-cluster-on-ubuntu-20-04/
+
+
 ![](https://computingforgeeks.com/wp-content/uploads/2018/07/kubernetes-3-node-cluster-2.png)
 
 Im using this https://linuxconfig.org/how-to-install-kubernetes-on-ubuntu-18-04-bionic-beaver-linux not because of the flannel driver
