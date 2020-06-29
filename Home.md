@@ -1,4 +1,15 @@
 ```
+git clone https://github.com/redis/hiredis.git
+cd hiredis
+make -j$(nproc) REQUIRE_CUSTOM_LIBRARIES_opt=1 static
+make install
+
+git clone https://github.com/sewenew/redis-plus-plus
+cd redis-plus-plus
+cmake .
+make -j$(nproc) REQUIRE_CUSTOM_LIBRARIES_opt=1 static
+make install
+
 git clone  https://github.com/grpc/grpc.git
 cd grpc
 git checkout tags/v1.28.1
