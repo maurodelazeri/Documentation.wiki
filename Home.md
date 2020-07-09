@@ -1,4 +1,8 @@
 ```
+wget https://download.libsodium.org/libsodium/releases/libsodium-1.0.18.tar.gz --no-check-certificate \ 
+&& tar -zxvf libsodium-1.0.18.tar.gz && cd libsodium-1.0.18 \ 
+&& ./configure && make -j$(nproc) && make install
+
 git clone https://github.com/redis/hiredis.git
 cd hiredis
 make -j$(nproc) REQUIRE_CUSTOM_LIBRARIES_opt=1 static
