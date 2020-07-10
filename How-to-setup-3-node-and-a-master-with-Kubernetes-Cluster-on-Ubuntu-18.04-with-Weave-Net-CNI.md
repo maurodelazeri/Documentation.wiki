@@ -1,3 +1,6 @@
+https://www.linuxtechi.com/install-kubernetes-k8s-on-ubuntu-20-04/
+
+
 https://kifarunix.com/install-and-deploy-kubernetes-cluster-on-ubuntu-20-04/
 
 
