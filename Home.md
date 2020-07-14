@@ -10,7 +10,7 @@ make install
 
 git clone https://github.com/sewenew/redis-plus-plus
 cd redis-plus-plus
-cmake .
+cmake . -DCMAKE_BUILD_TYPE=Release -DREDIS_PLUS_PLUS_CXX_STANDARD=17
 make -j$(nproc) REQUIRE_CUSTOM_LIBRARIES_opt=1 static
 make install
 
