@@ -1,4 +1,6 @@
 ```
+apt-get install gnutls-dev libsodium-dev
+
 wget https://download.libsodium.org/libsodium/releases/libsodium-1.0.18.tar.gz --no-check-certificate \ 
 && tar -zxvf libsodium-1.0.18.tar.gz && cd libsodium-1.0.18 \ 
 && ./configure && make -j$(nproc) && make install
