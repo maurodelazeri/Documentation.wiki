@@ -57,7 +57,7 @@ make install
 
 ### Go for this
 apt-get install libncurses5-dev bison
-wget https://downloads.mariadb.com/MariaDB/mariadb-10.3.12/source/mariadb-10.3.12.tar.gz && tar -zxvf mariadb-10.3.12.tar.gz && cmake . -DCMAKE_BUILD_TYPE=Release && make -j$(nproc) && make install
+wget https://downloads.mariadb.com/MariaDB/mariadb-10.5.4/source/mariadb-10.5.4.tar.gz && tar -zxvf mariadb-10.5.4.tar.gz && cmake . -DCMAKE_BUILD_TYPE=Release && make -j$(nproc) && make install
 
 git clone https://github.com/mariadb-corporation/mariadb-connector-c.git
 cd mariadb-connector-c
