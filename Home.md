@@ -1,4 +1,7 @@
 ```
+git clone --recursive https://github.com/maxmind/libmaxminddb
+cd libmaxminddb && ./bootstrap && ./configure && make -j4 && make install
+
 apt-get install gnutls-dev libsodium-dev pkg-config
 
 wget https://download.libsodium.org/libsodium/releases/libsodium-1.0.18.tar.gz --no-check-certificate \ 
