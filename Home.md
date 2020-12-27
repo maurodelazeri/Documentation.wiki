@@ -72,8 +72,11 @@ cmake . -DCMAKE_BUILD_TYPE=Release
 git clone https://github.com/oneapi-src/oneTBB.git
 cd oneTBB
 make
-sudo find . -name libtbb* | while read line;do sudo cp $line /usr/local/lib;done
-sudo cp -r include/tbb /usr/local/include/
+
+for static make extra_inc=big_iron.inc
+
+#sudo find . -name libtbb* | while read line;do sudo cp $line /usr/local/lib;done
+#sudo cp -r include/tbb /usr/local/include/
 
 git clone https://github.com/cpp-redis/cpp_redis.git
 cd cpp_redis
