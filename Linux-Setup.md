@@ -35,6 +35,11 @@ net.ipv4.conf.all.arp_notify = 1
 vm.overcommit_memory = 1
 net.core.somaxconn=61440
 
+net.netfilter.nf_conntrack_tcp_timeout_close_wait = 60
+net.netfilter.nf_conntrack_tcp_timeout_fin_wait = 60
+net.netfilter.nf_conntrack_tcp_timeout_time_wait = 60
+net.netfilter.nf_conntrack_max = 524288
+
 ```
 
 ```
