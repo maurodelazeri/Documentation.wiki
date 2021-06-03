@@ -31,14 +31,30 @@ session required pam_limits.so
 ```
 /etc/sysctl.conf
 
-net.ipv4.conf.all.arp_notify = 1
-vm.overcommit_memory = 1
-net.core.somaxconn=61440
-
-net.netfilter.nf_conntrack_tcp_timeout_close_wait = 60
-net.netfilter.nf_conntrack_tcp_timeout_fin_wait = 60
-net.netfilter.nf_conntrack_tcp_timeout_time_wait = 60
-net.netfilter.nf_conntrack_max = 524288
+vm.swappiness = 1
+net.ipv4.ip_forward = 1
+net.nf_conntrack_max = 1000000
+net.ipv4.conf.all.promote_secondaries = 1
+net.ipv4.conf.default.promote_secondaries = 1
+net.ipv4.conf.all.rp_filter = 0
+net.ipv4.conf.default.rp_filter = 0
+net.core.rmem_max = 8388608
+net.core.wmem_max = 8388608
+net.core.rmem_default = 2097152
+net.core.wmem_default = 2097152
+net.ipv4.tcp_rmem = 4096        2097152 8388608
+net.ipv4.tcp_wmem = 4096        2097152 8388608
+net.ipv4.tcp_mem = 8192 4194304 16777216
+net.core.netdev_max_backlog = 2500
+net.ipv4.tcp_syncookies = 1
+net.ipv4.tcp_timestamps = 1
+net.ipv4.tcp_window_scaling = 1
+net.ipv4.icmp_echo_ignore_broadcasts = 1
+net.ipv4.conf.default.arp_ignore = 1
+net.ipv4.conf.default.arp_announce = 2
+net.ipv4.conf.all.arp_ignore = 1
+net.ipv4.conf.all.arp_announce = 2
+net.netfilter.nf_conntrack_max=800000
 
 ```
 
