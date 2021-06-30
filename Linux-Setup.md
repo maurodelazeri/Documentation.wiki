@@ -1,4 +1,4 @@
-`apt-get update && apt-get upgrade -y && sudo apt-get dist-upgrade`
+`apt-get update && apt-get upgrade -y && sudo apt-get -y dist-upgrade`
 
 ulimit -n
 
